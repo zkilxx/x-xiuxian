@@ -230,3 +230,7 @@ design/                       当前选用母版与原生生图提示词
 视觉素材由原生生图工具制作，透明 Logo 保留真实 Alpha。见 [设计说明](docs/design.md) 与 [素材索引](design/README.md)。
 
 GitHub 标记来自 [Primer Octicons](https://github.com/primer/octicons)，MIT 授权说明保存在 [THIRD_PARTY_NOTICES.txt](extension/THIRD_PARTY_NOTICES.txt)。
+
+## 许可证
+
+本项目的原创内容采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)。第三方材料沿用各自的许可证。

@@ -230,3 +230,7 @@ design/                       Selected masters and native image-generation promp
 Visual assets were created with native image generation; transparent logos retain a real alpha channel. See the [design notes](docs/design.md) and [asset index](design/README.md), both in Chinese.
 
 The GitHub mark comes from [Primer Octicons](https://github.com/primer/octicons). Its MIT notice is included in [THIRD_PARTY_NOTICES.txt](extension/THIRD_PARTY_NOTICES.txt).
+
+## License
+
+Original work in this project is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). Third-party materials retain their respective licenses.
